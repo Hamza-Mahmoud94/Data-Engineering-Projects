@@ -1,0 +1,1 @@
+{"_invocation_id": "6ffc3aaa-f53f-4ad6-a13e-9212aa271705", "linked": {"0": {"name": "model.sales_analytics.sales_final", "type": "model"}, "1": {"name": "model.sales_analytics.stg_sales", "type": "model", "succ": [0]}}}
